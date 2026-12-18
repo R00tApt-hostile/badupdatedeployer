@@ -4,8 +4,6 @@
 
 BadUpdate Deployer scans a folder (or a pile of release zips), classifies every file against the known BadUpdate layout, shows you a plain-English deployment plan, and copies only what belongs onto the drive. The bundled Nyan Cat placeholder is caught and flagged; FreeMyXe, XeUnshackle, or a custom `.xex` is substituted automatically. Rock Band Blitz and ABadAvatar entry points are validated before you deploy, so a missing `Content/` tree or avatar stage binary is caught on the PC instead of on the console.
 
-Built with PySide6 in the same dark, quiet theme as the rest of the toolkit. Also runs headless via `--cli` for scripting.
-
 ---
 
 ## Features
